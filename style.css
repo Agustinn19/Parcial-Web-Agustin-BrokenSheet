@@ -1,0 +1,164 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Georgia, serif;
+  background: #111827;
+  color: #f9fafb;
+  line-height: 1.6;
+}
+
+.header {
+  grid-area: header;
+  background: #1f2937;
+  padding: 20px 40px;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.logo {
+  color: #f43f5e;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.nav-links {
+  display: flex;
+  gap: 16px;
+}
+
+.nav-links a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.main {
+  grid-area: main;
+}
+
+.hero,
+.stats-section,
+.skills-section,
+.challenge-section {
+  padding: 50px 40px;
+}
+
+.hero {
+  background: #1e3a8a;
+}
+
+.avatar {
+  width: 120px;
+  border-radius: 50%;
+  margin-bottom: 20px;
+}
+
+.hero-title {
+  color: #f43f5e;
+  margin-bottom: 10px;
+}
+
+.class-badge {
+  display: inline-block;
+  background: #f43f5e;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 20px;
+  margin-bottom: 20px;
+}
+
+.section-title {
+  margin-bottom: 20px;
+  color: #f43f5e;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 20px;
+}
+
+.stat-card,
+.skill-card {
+  background: #1f2937;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #f43f5e;
+}
+
+.stat-value {
+  font-size: 2rem;
+  color: #f43f5e;
+}
+
+.tags {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+
+.tag {
+  background: #f43f5e;
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-size: 0.8rem;
+}
+
+.challenge-section input,
+.challenge-section select {
+  width: 100%;
+  max-width: 500px;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: none;
+  border-radius: 6px;
+}
+
+.btn {
+  background: #f43f5e;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.footer {
+  grid-area: footer;
+  background: #1f2937;
+  text-align: center;
+  padding: 20px;
+}
+
+body {
+  min-height: 100vh;
+  display: grid;
+  grid-template-areas:
+    "header"
+    "main"
+    "footer";
+}
+
+@media (max-width: 768px) {
+  .nav {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .hero,
+  .stats-section,
+  .skills-section,
+  .challenge-section {
+    padding: 30px 20px;
+  }
+}
