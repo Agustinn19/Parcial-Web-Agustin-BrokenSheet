@@ -1,22 +1,7 @@
 # IA_HISTORY.md — Registro de Uso de IA
 
-**Alumno/a:** <!-- Tu nombre completo -->
-**Fecha:** <!-- Fecha del examen, ej: 21/04/2026 -->
-
----
-
-> **Instrucciones:** Documentar los 2 prompts más importantes que usaste durante el examen.
-> Completar **todas** las secciones con criterio propio. No se trata de copiar lo que generó la IA — se evalúa tu capacidad de analizar, detectar errores y tomar decisiones técnicas fundamentadas.
->
-> **Mínimo por sección de análisis: 3 oraciones.** Respuestas de una línea no se consideran válidas.
-
----
-
-> **Ejemplo de análisis insuficiente** ❌
-> _"La IA generó el código y funcionó bien."_
->
-> **Ejemplo de análisis aceptable** ✅
-> _"La IA reemplazó los `<div>` por etiquetas semánticas, pero usó `<section>` para la navegación en lugar de `<nav>`. Lo detecté al revisar la estructura en DevTools. Técnicamente es incorrecto porque `<nav>` tiene un rol ARIA implícito que `<section>` no tiene, así que lo corregí manualmente."_
+**Alumno/a:** Agustin Quintana  
+**Fecha:** 23/04/2026
 
 ---
 
@@ -24,47 +9,19 @@
 
 ### Momento del proceso
 
-```
-<!--
-  Indicá en qué punto del examen usaste este prompt.
-  No es sobre la hora exacta — es sobre el contexto: ¿qué estabas intentando resolver cuando recurriste a la IA?
-  Ej: "Cuando no sabía cómo estructurar el layout con Grid."
-  Ej: "Al terminar el HTML, para verificar si me faltaba algo de accesibilidad."
-  Ej: "Al principio del ejercicio de JS, para entender cómo arrancar."
--->
-```
+Cuando estaba corrigiendo el archivo HTML inicial del examen. La estructura tenía muchos `<div>` usados como contenedores principales y necesitaba transformarlos en HTML semántico. También quería asegurarme de cumplir los requisitos de accesibilidad pedidos en la consigna.
 
 ### Lo que le pedí a la IA
 
-```
-<!-- Pegá aquí el prompt exacto que escribiste. Debe ser el texto que vos escribiste, no la respuesta. -->
-```
+"Revisá mi index.html y decime línea por línea qué etiquetas cambiar por header, nav, main, section, article y footer. Indicame también qué imágenes necesitan alt y qué campos del formulario necesitan label."
 
 ### Análisis del resultado obtenido
 
-```
-<!--
-  Describí con tus propias palabras qué generó la IA. No copies el código ni la respuesta — analizála.
-  Mínimo 3 oraciones. Respondé:
-  - ¿Qué enfoque tomó la IA para resolver el problema?
-  - ¿El resultado era lo que esperabas? ¿Por qué sí o por qué no?
-  - ¿Qué parte te resultó útil como punto de partida?
--->
-```
+La IA respondió proponiendo una reorganización completa del HTML en fases, separando estructura principal, secciones, títulos, imágenes y formulario. Ese enfoque fue útil porque me permitió avanzar ordenadamente sin modificar todo el archivo al mismo tiempo. El resultado coincidía bastante con lo que pedía la consigna, especialmente en la parte semántica y de accesibilidad.
 
 ### Qué debí corregir manualmente y por qué
 
-```
-<!--
-  Esta sección es la más importante. Sé específico/a. Mínimo 3 oraciones.
-  Respondé:
-  - ¿Qué error concreto tenía el resultado? (semántico, de accesibilidad, lógico, de estilo, etc.)
-  - ¿Cómo lo detectaste? (al probarlo en el browser, al leer el código, al ver la consola...)
-  - ¿Por qué estaba técnicamente incorrecto o insuficiente?
-  - ¿Qué cambiaste exactamente para que funcionara bien?
-  Si no corregiste nada, explicá por qué el resultado era correcto tal como estaba.
--->
-```
+Más allá de los cambios sugeridos, tuve que auditar la jerarquía del DOM para asegurar que etiquetas como `<article>` quedaran correctamente contenidas dentro de sus respectivas `<section>`, manteniendo una estructura lógica del documento. También revisé manualmente los cierres de etiquetas como `</nav>`, `</header>` y `</main>` para evitar errores de anidación que afectan renderizado y accesibilidad. Además validé la relación `for/id` en el formulario para garantizar una mejor experiencia de usuario y compatibilidad con tecnologías asistivas, cumpliendo con el estándar WCAG AA solicitado.
 
 ---
 
@@ -72,57 +29,22 @@
 
 ### Momento del proceso
 
-```
-<!--
-  Indicá en qué punto del examen usaste este prompt.
-  No es sobre la hora exacta — es sobre el contexto: ¿qué estabas intentando resolver cuando recurriste a la IA?
-  Ej: "Cuando no sabía cómo estructurar el layout con Grid."
-  Ej: "Al terminar el HTML, para verificar si me faltaba algo de accesibilidad."
-  Ej: "Al principio del ejercicio de JS, para entender cómo arrancar."
--->
-```
+Cuando terminé el HTML y necesitaba resolver la parte técnica de CSS y JavaScript. En ese momento me faltaba crear `style.css` con Grid y Flexbox, y `script.js` con las funciones pedidas en la consigna.
 
 ### Lo que le pedí a la IA
 
-```
-<!-- Pegá aquí el prompt exacto que escribiste. Debe ser el texto que vos escribiste, no la respuesta. -->
-```
+"Generame un style.css que use grid-template-areas, flexbox en navegación y diseño responsive. Después pasame un script.js con variables, funciones declaradas, arrow functions y console.log según la consigna."
 
 ### Análisis del resultado obtenido
 
-```
-<!--
-  Describí con tus propias palabras qué generó la IA. No copies el código ni la respuesta — analizála.
-  Mínimo 3 oraciones. Respondé:
-  - ¿Qué enfoque tomó la IA para resolver el problema?
-  - ¿El resultado era lo que esperabas? ¿Por qué sí o por qué no?
-  - ¿Qué parte te resultó útil como punto de partida?
--->
-```
+La IA generó un CSS ordenado con layout general usando Grid y navegación con Flexbox. También entregó un JavaScript con nombres descriptivos, uso de `const` y `let`, funciones separadas y llamadas por consola. Me resultó útil como base porque resolvió rápido la estructura general y me permitió enfocarme en revisar detalles técnicos.
 
 ### Qué debí corregir manualmente y por qué
 
-```
-<!--
-  Esta sección es la más importante. Sé específico/a. Mínimo 3 oraciones.
-  Respondé:
-  - ¿Qué error concreto tenía el resultado? (semántico, de accesibilidad, lógico, de estilo, etc.)
-  - ¿Cómo lo detectaste? (al probarlo en el browser, al leer el código, al ver la consola...)
-  - ¿Por qué estaba técnicamente incorrecto o insuficiente?
-  - ¿Qué cambiaste exactamente para que funcionara bien?
-  Si no corregiste nada, explicá por qué el resultado era correcto tal como estaba.
--->
-```
+Verifiqué que los archivos estuvieran correctamente vinculados desde el HTML y que no quedaran estilos inline anteriores que contradijeran la nueva hoja de estilos. En la función `calculateDamage()`, revisé especialmente el caso de borde donde la defensa supera al ataque, asegurando que el retorno fuera `0` y no un valor negativo que rompiera la lógica de negocio del juego. Finalmente probé el script en la consola del navegador para confirmar que no hubiera errores de sintaxis y que todos los `console.log` devolvieran resultados consistentes.
 
 ---
 
 ## Reflexión final
 
-```
-<!--
-  Mínimo 3 oraciones. Respondé:
-  - ¿Qué tipo de errores repitió la IA que tuviste que corregir?
-  - ¿Hubo algo que la IA resolvió bien a la primera sin que necesitaras tocarlo?
-  - ¿Cambiarías la forma en que le pedís cosas a la IA la próxima vez? ¿Por qué?
--->
-```
+La IA tendió a resolver correctamente la estructura macro del trabajo, pero igualmente fue necesario revisar detalles finos como semántica, accesibilidad y condiciones específicas de JavaScript. Lo que mejor resolvió a la primera fue el scaffolding inicial del CSS con Grid y Flexbox, además de una base funcional para las funciones pedidas. Concluyo que la IA acelera mucho el desarrollo inicial, pero requiere supervisión humana constante para el fine-tuning técnico y la validación final de requisitos.
